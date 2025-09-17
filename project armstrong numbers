@@ -1,0 +1,5 @@
+num = 20
+print("table of 21")
+for i in range(1,13):
+ mul =num*i
+ print(f"21 x {i}= {mul}")
